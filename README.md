@@ -1,1 +1,1 @@
-# AirGuard
+# Pricexa
